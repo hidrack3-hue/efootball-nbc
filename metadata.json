@@ -1,0 +1,6 @@
+{
+  "name": "eFootball NBC - Tanzanian Option Files & Patches",
+  "description": "Dedicated mobile platform for PlayStation gamers and football fans in Tanzania featuring NBC Premier League option files, Simba SC, Yanga SC, Azam FC patches, kit packs, and USB installation guides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
